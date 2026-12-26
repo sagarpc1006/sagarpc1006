@@ -1,66 +1,33 @@
-<h1 align="center">Hi there, I'm Sagar Yadav 👋</h1>
- 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&pause=1000&color=0E75B6&center=true&vCenter=true&width=550&lines=Data+Analyst+from+India;SQL+%7C+Python+%7C+Power+BI+%7C+Data+Cleaning;Turning+Raw+Data+into+Real+Insights" alt="Typing SVG" />
+  <img src="assets/hero.svg" width="100%" alt="Sagar Yadav. Student / Passionate Data Engineer.">
 </p>
-<hr>
-<h3 align="center">🧭 About Me</h3>
- 
-<div align="center">
-🌱 I'm currently learning Data Analysis<br>
-💬 Ask me about : SQL, Python, Power BI, and Data Cleaning <br>
-📫 How to reach me : sagarpc1006@gmail.com <br>
-⚡ Fun fact : I like to stay busy
- <hr>
-</div>
-<h3 align="center">🌐 Connect with me</h3>
+
 <p align="center">
-<a href="https://linkedin.com/in/sagar-yadav-3b4381384" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="sagar-yadav-3b4381384" height="30" width="40" /></a>
-<a href="https://kaggle.com/sagaryadav1010" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="sagaryadav1010" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/sagarpc1006" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="sagarpc1006" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/sagaryadav10" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="sagaryadav10" height="30" width="40" /></a>
+  <img src="assets/about.svg" width="100%" alt="A passionate data engineer. Turning raw data into real insights. Featured: sales analysis, Policy Lens, EcoTrail. I&#x27;m a student and a passionate data engineer. My projects cover retail sales analysis with Python, SQL and Power BI, a machine learning app built with FastAPI and Streamlit, and a travel recommendation platform.">
 </p>
-<hr>
-<h3 align="center">💻 Tech Stack</h3>
- 
-<p align="left">
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white" />
-<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-<img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" />
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-<img src="https://img.shields.io/badge/Matplotlib-000000?style=for-the-badge&logo=matplotlib&logoColor=white" />
-<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-<img src="https://img.shields.io/badge/Antigravity-131314?style=for-the-badge&logoColor=white" />
-</p>
-<hr>
-<h3 align="center">📊 GitHub Analytics</h3>
- 
+
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=sagarpc1006&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <a href="https://www.linkedin.com/in/sagar-yadav-3b4381384/"><img src="assets/link-1.svg" width="45%" alt="LinkedIn in/sagar-yadav-3b4381384"></a>
 </p>
+
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sagarpc1006&theme=tokyo-night&hide_border=true" alt="Contribution Activity Graph" />
+  <img src="assets/header-work.svg" width="100%" alt="Featured work">
 </p>
-<hr>
-<h3 align="center">🐍 Contribution Snake</h3>
- 
+
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sagarpc1006/sagarpc1006/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sagarpc1006/sagarpc1006/output/github-snake.svg" />
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/sagarpc1006/sagarpc1006/output/github-snake.svg" />
-  </picture>
+  <a href="https://github.com/sagarpc1006/Superstore_Sales_Profitability_Analysis"><img src="assets/project-1.svg" width="49%" alt="Superstore_Sales_Profitability_Analysis: ETL and analysis of 2014-2017 retail sales, with a Power BI profit dashboard."></a>
+  <a href="https://github.com/sagarpc1006/Policy_Lens"><img src="assets/project-2.svg" width="49%" alt="Policy_Lens: Predicts insurance premium category with FastAPI and Streamlit."></a>
+  <a href="https://github.com/sagarpc1006/Travel-Recommendation"><img src="assets/project-3.svg" width="49%" alt="Travel-Recommendation: EcoTrail: sustainable, accessible travel picks, built with Team Code Atlas."></a>
 </p>
- 
+
+<p align="center">
+  <img src="assets/tools.svg" width="100%" alt="Tools I use: html, css, javascript, streamlit, fastapi, django, mongodb, mysql, postgresql, postman">
+</p>
+
+<p align="center">
+  <img src="profile/city-3d.svg" width="100%" alt="sagarpc1006's last 12 months of contributions as an animated 3D city, one building per day, with commits, pull requests, stars, forks, repos, best streak and top languages. Updated daily.">
+</p>
+
+<p align="center">
+  <img src="profile/fish.svg" width="100%" alt="Fish tank: a fish swims through the empty days of sagarpc1006's contribution graph and eats the food in them, while every day with contributions stays. Updated daily.">
+</p>

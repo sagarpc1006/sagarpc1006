@@ -1,0 +1,23 @@
+{
+  "username": "sagarpc1006",
+  "name": "Sagar Yadav",
+  "accent": "#d7ff3c",
+  "roles": ["Student", "Passionate Data Engineer"],
+  "chips": ["@sagarpc1006"],
+  "headlines": [
+    "A passionate data engineer.",
+    "Turning raw data into real insights.",
+    "Featured: sales analysis, Policy Lens, EcoTrail."
+  ],
+  "about": "I'm a student and a passionate data engineer. My projects cover retail sales analysis with Python, SQL and Power BI, a machine learning app built with FastAPI and Streamlit, and a travel recommendation platform.",
+  "links": [
+    {"kind": "linkedin", "label": "LinkedIn", "handle": "in/sagar-yadav-3b4381384", "url": "https://www.linkedin.com/in/sagar-yadav-3b4381384/"}
+  ],
+  "work_subtitle": "things I built",
+  "projects": [
+    {"repo": "Superstore_Sales_Profitability_Analysis", "description": "ETL and analysis of 2014-2017 retail sales, with a Power BI profit dashboard.", "language": "Jupyter Notebook", "language_color": "#DA5B0B"},
+    {"repo": "Policy_Lens", "description": "Predicts insurance premium category with FastAPI and Streamlit.", "language": "Python", "language_color": "#3572A5"},
+    {"repo": "Travel-Recommendation", "description": "EcoTrail: sustainable, accessible travel picks, built with Team Code Atlas.", "language": "JavaScript", "language_color": "#f1e05a"}
+  ],
+  "tools": ["html", "css", "javascript", "streamlit", "fastapi", "django", "mongodb", "mysql", "postgresql", "postman"]
+}
